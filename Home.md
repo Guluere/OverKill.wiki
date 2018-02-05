@@ -1,3 +1,3 @@
-Welcome to the Terraria-Mod-Team-w-Dogge- wiki!
+Welcome to the OverKill wiki!
 
-This is a mod for Terraria made by Guluere and Dogge, called OverKill.
+This is a mod made by Guluere, Zetapology, PyroManiacs and ElementalSquid, called OverKill.
