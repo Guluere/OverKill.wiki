@@ -1,7 +1,7 @@
 These are the projectiles in the game.
 
-**Aeroblast: **
+**Aeroblast:**
 The Aeroblast is used by the Aeroblast weapon.
 
-**Rubber Bullet: **
+**Rubber Bullet:**
 This can be used by any gun in the game.
