@@ -6,6 +6,6 @@ He is a trader that you can get in game by finding a strange herb. He sells item
 
 
 
-**# Enemy NPC's:**
+# **Enemy NPC's:**
 These are a list of enemy NPC's that you can find in game.
 
