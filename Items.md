@@ -10,3 +10,7 @@ The strange herb is an item that you can find in the game, once collected you sh
 # **Bars**
 
 These are the bars currently in the game.
+
+**Caelumite Bar:**
+
+The Caelumite Bar is usually one of the first bars you aquire in the mod. It spawns on the Sky Islands. It is pure humidity.
