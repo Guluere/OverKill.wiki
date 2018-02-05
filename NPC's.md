@@ -1,4 +1,4 @@
-**# Town NPC's:**
+# **Town NPC's:**
 These are the friendly NPC's that you can talk to in game.
 
 **Herb Trader (Default name is Brahmi):**
