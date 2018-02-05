@@ -14,3 +14,11 @@ These are the bars currently in the game.
 **Caelumite Bar:**
 
 The Caelumite Bar is usually one of the first bars you aquire in the mod. It spawns on the Sky Islands. It is pure humidity.
+
+**Super Steel:**
+
+Super Steel is a bar that can be used to craft various different items, for example it can be compressed into Titan Steel.
+
+**Titan Steel:**
+
+Titan Steel is currently the heaviest bar in the game. It is crafted with 10 Super Steel Bars at a Compressor.
