@@ -21,4 +21,4 @@ Super Steel is a bar that can be used to craft various different items, for exam
 
 **Titan Steel:**
 
-Titan Steel is currently the heaviest bar in the game. It is crafted with 10 Super Steel Bars at a Compressor.
+Titan Steel is currently the most expensive and heaviest bar in the game. It is crafted with 10 Super Steel Bars and 30 Titanium Bars at a Compressor!
