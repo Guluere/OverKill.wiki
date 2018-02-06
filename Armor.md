@@ -1,15 +1,17 @@
 **Caelumite Armor**
 The Caelumite armor set consists of the Caelumite Helmet, the Caelumite Chestplate and the Caelumite Leggings. The set appears as a greenish blue armor set that vaguely echoes the starting metal armors. The set bonus with tihs armor set is a 10% movement speed increase. The chestplate will allow you to view surrounding ore deposits, whereas the leggings will allow you to jump 10% higher.
+
 Crafting Recipe:
-*Caelumite Helmet:*
+
+_Caelumite Helmet:_
 12 Caelumite Bars
 6 Leather
 
-*Caelumite Breastplate:*
+_Caelumite Breastplate:_
 24 Caelumite Bars
 12 Leather
 
-*Caelumite Leggings:*
+_Caelumite Leggings !https://cdn.discordapp.com/attachments/409420967048380427/409549950008033290/CaelumiteLeggings.png! :_
 16 Caelumite Bars
 8 Leather
 
