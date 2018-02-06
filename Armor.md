@@ -1,11 +1,19 @@
-**Caelumite Helmet**
+**Caelumite Armor**
+The Caelumite armor set consists of the Caelumite Helmet, the Caelumite Chestplate and the Caelumite Leggings. The set appears as a greenish blue armor set that vaguely echoes the starting metal armors. The set bonus with tihs armor set is a 10% movement speed increase. The chestplate will allow you to view surrounding ore deposits, whereas the leggings will allow you to jump 10% higher.
+Crafting Recipe:
+*Caelumite Helmet:*
+12 Caelumite Bars
+6 Leather
 
-This is part of the Caelumite armor set. The set bonus is a 10% increase to speed.
+*Caelumite Breastplate:*
+24 Caelumite Bars
+12 Leather
 
-**Caelumite Chestplate**
+*Caelumite Leggings:*
+16 Caelumite Bars
+8 Leather
 
-This is part of the Caelumite armor set. If you wear this piece you will receive the Spelunker buff.
+Crafted at:
+Anvil
 
-**Caelumite Leggings**
-
-This is part of the Caelumite armor set. If you wear this piece you will receive a 10% jump boost.
+This armor set is actually useful up to Plantera despite the materials needed to craft it being acquired in mid-pre-Hardmode, because it is an infinite source of the Spelunker buff, and a cautious player can easily exploit this to their advantage in finding ores.
