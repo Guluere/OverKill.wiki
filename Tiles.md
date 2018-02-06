@@ -7,4 +7,4 @@ The compressor is a tile that can be used to compress items into more compact it
 The Caelumite Bar is crafted from the ore Caelumite. It can be used to craft various items, for example there is a sword that uses caelumite for its crafting material.
 
 **Super Steel Bar:**
-The Super Steel Bar is used to craft 'The True Sword of Steel' which is a sword in the game.
+The Super Steel Bar is a material bar that can be crafted in the game to create various weapons and armor.
