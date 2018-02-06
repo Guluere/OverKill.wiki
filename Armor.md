@@ -11,7 +11,7 @@ _Caelumite Breastplate:_
 24 Caelumite Bars
 12 Leather
 
-_Caelumite Leggings:_ !https://cdn.discordapp.com/attachments/409420967048380427/409549950008033290/CaelumiteLeggings.png!
+_Caelumite Leggings:_ 
 16 Caelumite Bars
 8 Leather
 
